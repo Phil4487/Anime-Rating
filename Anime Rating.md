@@ -1,4 +1,4 @@
-#+*Top Animes: 10/10
+## Top Animes: 10/10
 
 Drama - Your Name.
 RomKom - Mysterious Girlfriend X
@@ -196,4 +196,3 @@ RomKom - Smoking Behind the Supermarket with You 9.5/10
 ActoinKom - MARRIAGETOXIN 8.5/10
 Drama - The Apothecary Diaries 10/10
 Krimi - In/Spectre 9/10
-Liebesdrama - A Whisker Away 9.5/10
